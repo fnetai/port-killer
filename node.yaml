@@ -1,0 +1,10 @@
+name: port-killer
+features:
+  app: false
+  rollup:
+    iife: false
+
+inputs:
+  - name: port
+    alias: p
+    required: true
