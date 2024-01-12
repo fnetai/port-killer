@@ -1,4 +1,8 @@
 name: port-killer
+npm::name: "@fnet/port-killer"
+
+s::repo.url: https://gitlab.com/fnetai/port-killer.git
+
 features:
   app: false
   rollup:
