@@ -1,7 +1,0 @@
-targets:
-  - name: npm
-    enabled: true
-    params:
-      bin: fnet-port-killer
-      name: "@fnet/port-killer"
-      version: 0.1.4

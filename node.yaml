@@ -1,14 +1,11 @@
 name: port-killer
-npm::name: "@fnet/port-killer"
+
+ai::name: "@fnet/port-killer"
 
 s::repo.url: https://gitlab.com/fnetai/port-killer.git
 
+input: g::file://fnet/input.yaml
+
 features:
   app: false
-  rollup:
-    iife: false
-
-inputs:
-  - name: port
-    alias: p
-    required: true
+  iife: false
