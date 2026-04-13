@@ -2,10 +2,10 @@ name: port-killer
 
 ai::name: "@fnet/port-killer"
 
-s::repo.url: https://gitlab.com/fnetai/port-killer.git
+s::repo.url: https://github.com/fnetai/port-killer.git
 
 input: g::file://fnet/input.yaml
 
 features:
   app: false
-  iife: false
+  s::runtime.type: bun
